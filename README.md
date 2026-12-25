@@ -43,10 +43,6 @@ This application is structured in three main layers:
    - Verifies user access using the configured password and email hash
 
 ---
-Motivation
-Quick Start
-Usage
-Contributing
 ## Architecture
 
 ### CLI
